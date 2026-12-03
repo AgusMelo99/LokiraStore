@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+
+# Compilados y builds
+dist/
+build/
+.vercel/
+*.tsbuildinfo
+
+# Variables de entorno reales (NUNCA subir secretos; sí se sube .env.example)
+.env
+.env.*
+!.env.example
+
+# Logs y cobertura de tests
+logs/
+*.log
+npm-debug.log*
+coverage/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

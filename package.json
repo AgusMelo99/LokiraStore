@@ -1,0 +1,23 @@
+{
+  "name": "lokira-store",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LokiraStore — E-commerce mobile-first de indumentaria (Monorepo MERN + TypeScript)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:shared": "npm run build -w @lokira/shared",
+    "build": "npm run build -w @lokira/shared && npm run build -w @lokira/api && npm run build -w @lokira/web",
+    "typecheck": "npm run build -w @lokira/shared && npm run typecheck -w @lokira/api && npm run typecheck -w @lokira/web",
+    "dev:api": "npm run build -w @lokira/shared && npm run dev -w @lokira/api",
+    "dev:web": "npm run build -w @lokira/shared && npm run dev -w @lokira/web"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
