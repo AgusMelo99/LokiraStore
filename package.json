@@ -16,7 +16,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "prepare": "husky"
+    "prepare": "husky",
+    "test": "npm run build -w @lokira/shared && npm run test -w @lokira/api"
   },
   "engines": {
     "node": ">=22.0.0"

@@ -17,7 +17,7 @@ export default tseslint.config(
 
   // 3. Variables globales de Node para backend y shared
   {
-    files: ["apps/api/src/**/*.ts", "packages/shared/src/**/*.ts"],
+    files: ["apps/api/src/**/*.ts", "packages/shared/src/**/*.ts", "apps/api/tests/**/*.ts"],
     languageOptions: {
       globals: globals.node
     }
