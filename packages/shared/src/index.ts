@@ -4,12 +4,7 @@ import { z } from "zod";
  * Estados válidos de un pedido en LokiraStore y sus transiciones permitidas.
  * Compartido entre Backend (reglas de negocio) y Frontend (botones del panel Admin).
  */
-export const ESTADOS_PEDIDO = [
-  "pendiente",
-  "confirmado",
-  "entregado",
-  "cancelado"
-] as const;
+export const ESTADOS_PEDIDO = ["pendiente", "confirmado", "entregado", "cancelado"] as const;
 
 export const estadoPedidoSchema = z.enum(ESTADOS_PEDIDO);
 
