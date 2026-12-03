@@ -15,6 +15,8 @@ E-commerce mobile-first de indumentaria con variantes (talle/color), galería en
 _(En Windows PowerShell, usar `npm.cmd` si `npm.ps1` está bloqueado por ExecutionPolicy)._
 
 - `npm run typecheck` — compila `@lokira/shared` y valida tipos en todo el monorepo.
+- `npm run lint` — corre ESLint (JS, TypeScript y React) en todo el monorepo.
+- `npm run format` / `npm run format:check` — formatea o verifica el estilo con Prettier.
 - `npm run build` — build completo (`shared`, `api`, `web`).
 - `npm run dev:api` / `npm run dev:web` — levanta backend o frontend en desarrollo.
 
@@ -38,6 +40,7 @@ _(En Windows PowerShell, usar `npm.cmd` si `npm.ps1` está bloqueado por Executi
 - NO hacer `DELETE` físico de productos: usar borrado lógico (`activo: false`) para no romper pedidos históricos.
 - NO confiar en precios ni totales enviados desde el frontend: siempre recalcular en servidor.
 - NO usar `try/catch` innecesarios en rutas async de Express 5 (los errores van al error handler central).
+- NO usar `{ new: true }` en `findByIdAndUpdate` (deprecado en Mongoose 9): usar `{ returnDocument: "after", runValidators: true }`.
 - NO instalar librerías nuevas sin consultarlo primero.
 
 ## 5. Forma de trabajo con agentes
