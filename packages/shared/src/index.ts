@@ -1,30 +1,40 @@
 import { z } from "zod";
 
 /**
- * Estados válidos de un pedido en LokiraStore y sus transiciones permitidas.
- * Compartido entre Backend (reglas de negocio) y Frontend (botones del panel Admin).
+ * Valid order statuses and allowed state transitions for LokiraStore.
+ * Shared across backend (domain rules) and frontend (admin panel actions).
  */
-export const ESTADOS_PEDIDO = ["pendiente", "confirmado", "entregado", "cancelado"] as const;
+export const ORDER_STATUSES = ["pending", "confirmed", "delivered", "cancelled"] as const;
 
-export const estadoPedidoSchema = z.enum(ESTADOS_PEDIDO);
+export const orderStatusSchema = z.enum(ORDER_STATUSES);
 
-// z.infer genera automáticamente el tipo TypeScript:
-// "pendiente" | "confirmado" | "entregado" | "cancelado"
-export type EstadoPedido = z.infer<typeof estadoPedidoSchema>;
+// z.infer derives the TypeScript union type automatically:
+// "pending" | "confirmed" | "delivered" | "cancelled"
+export type OrderStatus = z.infer<typeof orderStatusSchema>;
 
-export const TRANSICIONES_PEDIDO: Record<EstadoPedido, readonly EstadoPedido[]> = {
-  pendiente: ["confirmado", "cancelado"],
-  confirmado: ["entregado", "cancelado"],
-  entregado: [],
-  cancelado: []
+export const ORDER_STATUS_TRANSITIONS: Record<OrderStatus, readonly OrderStatus[]> = {
+  pending: ["confirmed", "cancelled"],
+  confirmed: ["delivered", "cancelled"],
+  delivered: [],
+  cancelled: []
 };
 
 /**
- * Schema compartido de respuesta de salud de la API (/api/health).
+ * User-facing Spanish labels for each order status.
+ */
+export const ORDER_STATUS_LABELS: Record<OrderStatus, string> = {
+  pending: "Pendiente",
+  confirmed: "Confirmado",
+  delivered: "Entregado",
+  cancelled: "Cancelado"
+};
+
+/**
+ * Shared response schema for GET /api/health.
  */
 export const healthResponseSchema = z.object({
   ok: z.boolean(),
-  servicio: z.string(),
+  service: z.string(),
   version: z.string()
 });
 

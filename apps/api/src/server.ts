@@ -1,8 +1,8 @@
-import { crearApp } from "./app.js";
+import { createApp } from "./app.js";
 
 const PORT = Number(process.env.PORT) || 3000;
-const app = crearApp();
+const app = createApp();
 
 app.listen(PORT, () => {
-  console.log(`API de LokiraStore corriendo en http://localhost:${PORT}`);
+  console.log(`LokiraStore API running on http://localhost:${PORT}`);
 });

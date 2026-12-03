@@ -1,4 +1,4 @@
-import { ESTADOS_PEDIDO } from "@lokira/shared";
+import { ORDER_STATUS_LABELS, ORDER_STATUSES } from "@lokira/shared";
 
 export function App() {
   return (
@@ -12,12 +12,12 @@ export function App() {
         <code className="rounded bg-stone-200 px-1.5 py-0.5 text-xs">@lokira/shared</code>:
       </p>
       <div className="mt-4 flex flex-wrap gap-2">
-        {ESTADOS_PEDIDO.map((estado) => (
+        {ORDER_STATUSES.map((status) => (
           <span
-            key={estado}
-            className="rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-xs font-medium capitalize shadow-xs"
+            key={status}
+            className="rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-xs font-medium shadow-xs"
           >
-            {estado}
+            {ORDER_STATUS_LABELS[status]}
           </span>
         ))}
       </div>
