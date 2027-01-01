@@ -12,7 +12,7 @@
   1. **Look editorial / moderno de alto contraste:** Grilla limpia tipo _lookbook_ con fotos verticales grandes donde la ropa es protagonista, títulos de impacto (ej. _NUEVA COLECCIÓN_) y botones oscuros de alto contraste.
   2. **E-commerce ágil y scaneable (100% mobile-first):** Tarjetas aireadas con bordes suaves, categorías claras, badges de novedad/destacado y un color acento puntual para llamadas a la acción o avisos.
   3. **Calidez boutique femenina:** Fondos neutros suaves (blanco hueso / crema / arena), bloques editoriales delicados y equilibrio entre tipografía con personalidad en títulos y tipografía muy legible en precios y talles.
-- **Paleta final:** Se terminará de ajustar usando los colores del logo oficial de Lokira una vez entregado.
+- **Paleta base elegida:** Línea **Boutique Cálida** con giro moderno/indie — crema `#F5EFEA`, taupe `#C9BFB5`, durazno `#F5DFCE` y carbón `#2D251F` _(sujeta a ajuste fino usando los colores del logo oficial de Lokira y fotos reales una vez entregados)_.
 
 ---
 
@@ -79,5 +79,5 @@
 
 - [ ] Recibir archivo del **logo oficial de Lokira** (y confirmar si aporta un color acento propio).
 - [ ] Confirmar **listado de categorías iniciales** del menú.
-- [ ] Confirmar cuál de las propuestas estéticas de la muestra prefiere como línea definitiva.
+- [x] Confirmar propuesta estética base (**Boutique Cálida moderna**; ajuste fino de acento al recibir el logo).
 - [ ] _(Al pasar a producción)_ Cargar el número de **WhatsApp comercial** real en las variables de entorno.

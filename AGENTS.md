@@ -9,6 +9,7 @@ E-commerce mobile-first de indumentaria con variantes (talle/color), galería en
   - `apps/api` (`@lokira/api`): Node 22+ · Express 5 · Mongoose 9 · TypeScript (ESM).
   - `apps/web` (`@lokira/web`): React 19 · Vite · Tailwind CSS v4 · TypeScript.
 - **Requerimientos de negocio:** ver `docs/requerimientos.md`.
+- **Decisiones de arquitectura y AppSec:** ver `docs/architecture.md`.
 
 ## 2. Comandos útiles
 
